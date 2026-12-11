@@ -1,38 +1,50 @@
-Trabalho Prático AV2 — PCA
+# 🎓 Sistema de Cadastro de Alunos
 
-Sistema de Cadastro de Alunos
-Centro Universitário Serra dos Órgãos — 2025
-Aluno(a): Jeorgia Luiza da Rosa Canto
-Matrícula: 06014796 - TURMA: A
+Trabalho prático da **AV2 de PCA**, do **Centro Universitário Serra dos Órgãos (UNIFESO)**, em 2025.
+Sistema em **Python** para cadastrar, consultar, editar e remover alunos por um menu no terminal. Os dados ficam salvos em um arquivo **CSV** com a biblioteca **pandas**.
 
-OBJETIVO:
+![Python](https://img.shields.io/badge/Python_3.10+-3776AB?style=flat&logo=python&logoColor=white)
+![pandas](https://img.shields.io/badge/pandas-150458?style=flat&logo=pandas&logoColor=white)
 
-Este sistema foi criado para facilitar o cadastro e a consulta de alunos. Ele permite registrar informações básicas, localizar um aluno rapidamente e manter esses dados salvos para uso futuro.
+## ✨ Funcionalidades
 
-Com ele, é possível:
+- **Cadastrar** alunos, com matrícula gerada automaticamente
+- **Buscar** por matrícula ou por nome (sem diferenciar maiúsculas e minúsculas)
+- **Editar** qualquer campo do cadastro
+- **Remover** alunos, com confirmação
+- **Persistência automática** em `alunos.csv`: nada se perde ao fechar o programa
 
-- Cadastrar novos alunos
-- Buscar alunos pelo nome ou matrícula
-- Atualizar informações quando necessário
-- Remover alunos que não fazem mais parte da lista
+Dados guardados de cada aluno: matrícula, nome, rua, número, bairro, cidade, UF, telefone e e-mail.
 
-Todas as informações ficam guardadas automaticamente em um arquivo CSV, garantindo que nada seja perdido. O sistema funciona por meio de um menu simples, que orienta o usuário em cada etapa.
+## 📁 Estrutura
 
-### DEPENDÊNCIAS USADAS ###
+```
+├── alunos.py    # Funções do sistema (carregar, inserir, pesquisar, editar, remover) e menu
+├── main.py      # Ponto de entrada alternativo com o menu principal
+└── alunos.csv   # Base de dados
+```
 
-Este projeto utiliza o "pandas", 
+## 🚀 Como executar
 
-# Para instalar utilize:
+**Pré-requisito:** Python 3.10 ou superior
 
+```bash
+git clone https://github.com/Jeorgia-Canto/trabalho-av2-pca.git
+cd trabalho-av2-pca
 pip install pandas
-
-# Ao executá-lo utilize:
-
 python alunos.py
+```
 
----------------------------------
-Testado em:
+**Menu:**
 
-VSCode
-Windows 10
-Python 3.10+
+```
+1 - INSERIR
+2 - PESQUISAR   → depois: (E)ditar, (R)emover ou (V)oltar
+3 - SAIR
+```
+
+Testado no Windows 10, com VS Code e Python 3.10+.
+
+## 👩‍💻 Autora
+
+**Jeorgia Luiza da Rosa Canto**: [GitHub](https://github.com/Jeorgia-Canto) · [LinkedIn](https://www.linkedin.com/in/jeorgiacanto)
